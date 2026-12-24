@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.add("js");</script>
+  <title>Станислав Агарков — Java Senior/Lead Developer · mister-parser</title>
+  <meta name="description" content="Портфолио инженера: Java/Spring микросервисы, инструменты на Go и Rust, браузерные расширения, десктоп-приложения и 1600+ парсеров.">
+  <meta name="theme-color" content="#070b16" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f8fafc" media="(prefers-color-scheme: light)">
+  <link rel="canonical" href="https://mister-parser.ru/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Станислав Агарков — Java Senior/Lead Developer">
+  <meta property="og:description" content="Микросервисы на Java, инструменты на Go и Rust, браузерные расширения, десктоп-приложения и 1600+ парсеров.">
+  <meta property="og:url" content="https://mister-parser.ru/">
+  <meta property="og:image" content="https://mister-parser.ru/assets/og-cover.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <div class="bg-decor" aria-hidden="true">
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+    <div class="bg-grid"></div>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="mister-parser — на главную">
+        <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+        <span class="brand-text">mister<span class="brand-underscore">_</span>parser</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a href="#about">Обо мне</a>
+        <a href="#experience">Опыт</a>
+        <a href="#projects">Проекты</a>
+        <a href="#skills">Стек</a>
+        <a href="#parsers">Парсеры</a>
+        <a class="nav-github" href="https://github.com/agarkoff" target="_blank" rel="noopener noreferrer">
+          GitHub
+          <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M14 3h7v7h-2V6.41l-9.29 9.3-1.42-1.42 9.3-9.29H14V3z"/><path fill="currentColor" d="M19 19H5V5h6V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-6h-2v6z"/></svg>
+        </a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Переключить тему" title="Переключить тему">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 17a5 5 0 1 1 0-10 5 5 0 0 1 0 10zm0-2a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm0-13h1v3h-2V2h1zm0 17h1v3h-2v-3h1zM4.22 5.64l1.42-1.42 2.12 2.12-1.42 1.42L4.22 5.64zm12.02 12.02 1.42-1.42 2.12 2.12-1.42 1.42-2.12-2.12zM2 11h3v2H2v-2zm17 0h3v2h-3v-2zM4.22 18.36l2.12-2.12 1.42 1.42-2.12 2.12-1.42-1.42zm12.02-12.02 2.12-2.12 1.42 1.42-2.12 2.12-1.42-1.42z"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12.3 3a9 9 0 1 0 8.7 11.4A7.5 7.5 0 0 1 12.3 3z"/></svg>
+        </button>
+        <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="eyebrow-dot"></span>Java Senior/Lead Developer · с 2007 года в IT</p>
+        <h1 id="hero-title">Надёжный backend<br>и инструменты,<br><span class="grad-text">которыми приятно пользоваться.</span></h1>
+        <p class="hero-lead">
+          Проектирую и развиваю микросервисы на Java и Spring, разбираю монолиты, настраиваю CI/CD и интеграции.
+          В собственных проектах довожу идею до продукта: от парсера и CLI до веб-приложения, браузерного расширения
+          и нативного приложения для Windows.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">Смотреть проекты</a>
+          <a class="btn btn-ghost" href="https://github.com/agarkoff" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1.1-.8.1-.8.1-.8 1.2.1 1.9 1.3 1.9 1.3 1.1 1.9 2.9 1.3 3.6 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0c2.3-1.6 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>
+            agarkoff на GitHub
+          </a>
+        </div>
+        <dl class="hero-facts" aria-label="Ключевые факты">
+          <div><dt>Опыт</dt><dd>17+ лет</dd></div>
+          <div><dt>Парсеров</dt><dd>1 600+</dd></div>
+          <div><dt>Языки</dt><dd>Java · Go · Rust · C++ · C#</dd></div>
+        </dl>
+      </div>
+
+      <div class="hero-visual reveal" aria-hidden="true">
+        <div class="terminal">
+          <div class="terminal-bar">
+            <span class="tdot tdot-r"></span><span class="tdot tdot-y"></span><span class="tdot tdot-g"></span>
+            <span class="terminal-title">~/portfolio — zsh</span>
+          </div>
+          <pre class="terminal-body"><code><span class="t-prompt">$</span> whoami
+<span class="t-out">stanislav — java senior/lead developer</span>
+
+<span class="t-prompt">$</span> cat stack.txt
+<span class="t-key">Java</span> · Spring Boot · PostgreSQL · Kafka · RabbitMQ
+<span class="t-key">Rust</span> · Go · C++20 · C# /.NET · TypeScript · Python
+
+<span class="t-prompt">$</span> ls projects/
+aipanel/  heatloop/  lumencalc/  varton/  zakupki-gov-ru/
+aisessions/  jiratools/  deployscript/  revitprinter/  bonds/
+
+<span class="t-prompt">$</span> ./stats --brief
+<span class="t-green">17+ лет в IT · 1 600+ парсеров · 37 публичных репозиториев</span>
+<span class="t-cursor"></span></code></pre>
+        </div>
+        <div class="orbit-card orbit-1"><span class="orbit-k">Java</span><span>Spring Boot 3</span></div>
+        <div class="orbit-card orbit-2"><span class="orbit-k">Rust</span><span>axum · tokio</span></div>
+        <div class="orbit-card orbit-3"><span class="orbit-k">Go</span><span>CLI · API</span></div>
+      </div>
+    </section>
+
+    <section class="container stats-band reveal" aria-label="Цифры">
+      <div class="stat-card">
+        <div class="stat-num"><span data-count="17">0</span><sup>+</sup></div>
+        <div class="stat-label">лет в разработке</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num"><span data-count="1606">0</span><sup>+</sup></div>
+        <div class="stat-label">парсеров магазинов и прайсов</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num"><span data-count="37">0</span></div>
+        <div class="stat-label">публичных репозиториев на GitHub</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num"><span data-count="4">0</span></div>
+        <div class="stat-label">ключевых языка вне Java: Go, Rust, C++, C#</div>
+      </div>
+    </section>
+
+    <section class="section container" id="about" aria-labelledby="about-title">
+      <div class="section-head reveal">
+        <p class="section-eyebrow">01 — Обо мне</p>
+        <h2 id="about-title">От микросервисов до нативных утилит</h2>
+        <p class="section-lead">
+          Более 17 лет в разработке: начинал с веб- и серверных сервисов для сотовых операторов, прошёл через Java TechLead
+          в логистике, ЭДО и маркетплейсах, а в личных проектах постоянно расширяю круг инструментов — Rust, Go, C++,
+          C#, TypeScript и Python.
+        </p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-panel reveal">
+          <h3>Как я работаю</h3>
+          <ul class="check-list">
+            <li>Пишу понятный код без warning'ов IDEA и сопровождаю его тестами — от unit до интеграционных.</li>
+            <li>Разбиваю монолиты на микросервисы там, где это действительно нужно, и не смешиваю ответственности.</li>
+            <li>Делаю атомарные коммиты, провожу ревью кода и задач, документирую релизы и выстраиваю CI/CD.</li>
+            <li>Умею работать самостоятельно: оценивать сроки, риски и доводить инструмент до удобного интерфейса.</li>
+          </ul>
+        </div>
+        <div class="about-cards">
+          <article class="about-card reveal">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M4 5a2 2 0 0 1 2-2h5v2H6v14h5v2H6a2 2 0 0 1-2-2V5zm7 6h7V9l4 3-4 3v-2h-7v-2z"/></svg>
+            </div>
+            <h3>Backend и интеграции</h3>
+            <p>Spring Boot, JPA/JDBC, PostgreSQL, Kafka и RabbitMQ, REST и SOAP, OAuth2, парсинг и обмен с внешними системами.</p>
+          </article>
+          <article class="about-card reveal">
+            <div class="icon-box icon-box-violet" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M12 2 2 7l10 5 10-5-10-5zm0 7.8L4.5 6.1 12 2.2l7.5 3.9L12 9.8zM2 12l10 5 10-5v2.2l-10 5-10-5V12zm0 4.8 10 5 10-5V19l-10 5-10-5v-2.2z"/></svg>
+            </div>
+            <h3>Архитектура и техлидство</h3>
+            <p>Проектирование микросервисов, оценка задач, планирование и выпуск релизов, ревью кода, наставничество команды.</p>
+          </article>
+          <article class="about-card reveal">
+            <div class="icon-box icon-box-amber" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M9.5 3 4 5.5v3.2l5.5-2.4v12.4l-4 1.7v-8.2L2 13.6V19l7.5-3.2L17 19V5l-7.5-2zm9.5.5v10.1l-4-1.7V5.2L19 3.5z"/></svg>
+            </div>
+            <h3>Инструменты и автоматизация</h3>
+            <p>CLI и веб-панели для Jira, GitLab, Kubernetes, деплоя и анализа кода. Всё, что повторяется, должно автоматизироваться.</p>
+          </article>
+          <article class="about-card reveal">
+            <div class="icon-box icon-box-green" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M21 3H3a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h18a1 1 0 0 0 1-1V4a1 1 0 0 0-1-1zm-1 2v4H4V5h16zM4 19V11h16v8H4zm3-6h4v2H7v-2zm0 4h7v2H7v-2z"/></svg>
+            </div>
+            <h3>От идеи до продакшена</h3>
+            <p>Собственный self-hosted Git и хостинг в Docker: домены, HTTPS, деплой, мониторинг и расширения для рабочего браузера.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="experience" aria-labelledby="exp-title">
+      <div class="section-head reveal">
+        <p class="section-eyebrow">02 — Опыт работы</p>
+        <h2 id="exp-title">Путь: от серверного Java до техлида</h2>
+        <p class="section-lead">Ключевые места работы и роли — из резюме. Без личных контактов и лишних подробностей.</p>
+      </div>
+
+      <ol class="timeline">
+        <li class="timeline-item reveal">
+          <div class="timeline-date">2022 — наст. время</div>
+          <div class="timeline-card">
+            <div class="timeline-top"><h3>Java TechLead</h3><span class="company">Пульс АйТиМ</span></div>
+            <p>Архитектура микросервисов и разбиение монолитов, Java 17, Spring Boot 3, JPA/JDBC, PostgreSQL, Kafka, RabbitMQ, OAuth2, GitLab CI/CD, ELK. REST API по document-first, интеграции с внешними маркетплейсами, мониторинг Grafana, логирование Logstash/MDC.</p>
+            <div class="tag-row"><span>Spring Boot 3</span><span>Kafka</span><span>PostgreSQL</span><span>OAuth2</span><span>Grafana</span></div>
+          </div>
+        </li>
+        <li class="timeline-item reveal">
+          <div class="timeline-date">2021 — 2022</div>
+          <div class="timeline-card">
+            <div class="timeline-top"><h3>Java TechLead</h3><span class="company">ДПД РУС</span></div>
+            <p>Транспортно-логистические комплексы и порты: проектирование архитектуры микросервисов, ревью кода, разбор задач с аналитиками, SQL, релизы. Стек: Spring Boot, JPA, JDBC, PostgreSQL, Kafka, RabbitMQ, GitLab CI/CD, Maven и Gradle.</p>
+            <div class="tag-row"><span>Spring Boot</span><span>PostgreSQL</span><span>RabbitMQ</span><span>GitLab CI</span></div>
+          </div>
+        </li>
+        <li class="timeline-item reveal">
+          <div class="timeline-date">2018 — 2021</div>
+          <div class="timeline-card">
+            <div class="timeline-top"><h3>Java TechLead</h3><span class="company">Эдисофт</span></div>
+            <p>Приложение для маршрутизации электронных документов: архитектура, ревью кода и задач системного анализа, оценка задач бизнеса, планирование и выпуск релизов, настройка CI на Jenkins, интеграции с провайдерами ЭДО по REST и SOAP. Java 8, PostgreSQL, ActiveMQ, Spring 4, Hibernate 5, Maven.</p>
+            <div class="tag-row"><span>Java 8</span><span>Spring</span><span>ActiveMQ</span><span>Jenkins</span><span>SOAP</span></div>
+          </div>
+        </li>
+        <li class="timeline-item reveal">
+          <div class="timeline-date">2014 — 2018</div>
+          <div class="timeline-card">
+            <div class="timeline-top"><h3>Java-разработчик</h3><span class="company">фриланс / частная практика</span></div>
+            <p>Парсеры и сопутствующее ПО для нескольких сотен организаторов совместных покупок: Java + Swing, Apache HttpClient, OkHttpClient, Selenium, PhantomJS, Apache POI, работа через TOR, Spring Boot и Camel, PostgreSQL, JUnit, JAXB. Самостоятельное планирование, оценка сроков и рисков.</p>
+            <div class="tag-row"><span>Java + Swing</span><span>Selenium</span><span>Apache POI</span><span>Spring Boot</span></div>
+          </div>
+        </li>
+        <li class="timeline-item reveal">
+          <div class="timeline-date">2011 — 2014</div>
+          <div class="timeline-card">
+            <div class="timeline-top"><h3>Программист</h3><span class="company">ООО «ОТР»</span></div>
+            <p>Система электронного документооборота для Федерального казначейства: Java, Spring, Hibernate, Oracle, ZKoss. Разработка сервера криптографии для электронных цифровых подписей в проекте СУФД.</p>
+            <div class="tag-row"><span>Java</span><span>Oracle</span><span>ZKoss</span><span>Hibernate</span></div>
+          </div>
+        </li>
+        <li class="timeline-item reveal">
+          <div class="timeline-date">2009 — 2011</div>
+          <div class="timeline-card">
+            <div class="timeline-top"><h3>Программист</h3><span class="company">ООО «ЕММС»</span></div>
+            <p>Сервисы для контент-провайдеров и операторов сотовой связи: Java 6, Tomcat, MySQL, Ant, Subversion/Git, Trac, JSP, Groovy. Проекты USSD-меню, SMS/MMS-рассылки, подписки и тарификация, приложения для ВКонтакте, Одноклассников, Мой Мир и Facebook. Работа в Scrum-команде 4–6 человек.</p>
+            <div class="tag-row"><span>Java 6</span><span>MySQL</span><span>Tomcat</span><span>JSP</span><span>Groovy</span></div>
+          </div>
+        </li>
+        <li class="timeline-item reveal">
+          <div class="timeline-date">2007 — 2008</div>
+          <div class="timeline-card">
+            <div class="timeline-top"><h3>Программист</h3><span class="company">СВ-Сервис · СофТраст</span></div>
+            <p>Старт карьеры: разработка сайтов, CMS и вёрстка, интернет-магазин с оплатой через WebMoney; развитие кастомных GUI-компонентов для системы учёта лекарственных средств.</p>
+            <div class="tag-row"><span>Web</span><span>CMS</span><span>GUI</span></div>
+          </div>
+        </li>
+      </ol>
+
+      <div class="edu-row reveal">
+        <div class="edu-card">
+          <span class="edu-label">Образование</span>
+          <strong>БГТУ им. В.Г. Шухова, 2008</strong>
+          <span>Программное обеспечение вычислительной техники и автоматизированных систем</span>
+        </div>
+        <div class="edu-card">
+          <span class="edu-label">Принцип</span>
+          <strong>Понятный код и предсказуемые релизы</strong>
+          <span>Атомарные коммиты, ревью, тесты, документация и автоматизация вместо ручной работы.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects" aria-labelledby="projects-title">
+      <div class="section-head reveal">
+        <p class="section-eyebrow">03 — Проекты</p>
+        <h2 id="projects-title">Что сделано</h2>
+        <p class="section-lead">
+          Подборка из публичных репозиториев GitHub, self-hosted Git и локальных проектов. Ссылка ведёт на исходники,
+          если репозиторий открыт; приватные работы показаны без ссылки.
+        </p>
+      </div>
+
+      <div class="filter-bar reveal" role="group" aria-label="Фильтр проектов">
+        <button class="filter-btn is-active" type="button" data-filter="all">Все <span class="filter-count">17</span></button>
+        <button class="filter-btn" type="button" data-filter="web">Web</button>
+        <button class="filter-btn" type="button" data-filter="backend">Backend</button>
+        <button class="filter-btn" type="button" data-filter="tools">Инструменты</button>
+        <button class="filter-btn" type="button" data-filter="desktop">Desktop</button>
+        <button class="filter-btn" type="button" data-filter="extensions">Расширения</button>
+      </div>
+
+      <div class="projects-grid" id="projects-grid">
+        <article class="project-card accent-cyan reveal" data-cats="web backend tools">
+          <div class="project-head">
+            <span class="project-icon" aria-hidden="true">AP</span>
+            <span class="project-cat">Web · Rust</span>
+          </div>
+          <h3>AiPanel</h3>
+          <p>Веб-панель для локальных сессий Claude Code, opencode, Codex и DSH: лента сессии и ответы на запросы инструментов прямо из браузера, запуск новых сессий, дерево файлов, git-история, диффы, мобильная версия и web-push.</p>
+          <div class="project-tags"><span>Rust</span><span>axum</span><span>WebSocket</span><span>Docker</span></div>
+          <div class="project-links">
+            <a href="https://github.com/agarkoff/aipanel" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="project-card accent-orange reveal" data-cats="web backend">
+          <div class="project-head">
+            <span class="project-icon" aria-hidden="true">HL</span>
+            <span class="project-cat">Web · Инженерия</span>
+          </div>
+          <h3>HeatLoop</h3>
+          <p>Интерактивное моделирование радиаторов, теплопотерь и труб в квартире: план рисуется мышью, стены, окна и слои материалов, проверка точки росы, итерационный расчёт теплоотдачи и баланса помещений.</p>
+          <div class="project-tags"><span>Rust</span><span>axum</span><span>React</span><span>TypeScript</span><span>Docker</span></div>
+          <div class="project-links"><span class="private-note">self-hosted Git</span></div>
+        </article>
+
+        <article class="project-card accent-amber reveal" data-cats="web backend">
+          <div class="project-head">
+            <span class="project-icon" aria-hidden="true">LC</span>
+            <span class="project-cat">Web · SaaS</span>
+          </div>
+          <h3>LumenCalc</h3>
+          <p>Профессиональный веб-калькулятор для проектирования светодиодных модулей и светильников: базы светодиодов, расчёт модуля и светильника, генератор печатных плат, экспорт результатов и лицензионный доступ.</p>
+          <div class="project-tags"><span>Rust</span><span>axum</span><span>React 19</span><span>PostgreSQL</span><span>Docker</span></div>
+          <div class="project-links">
+            <a href="https://agilex.pro/" target="_blank" rel="noopener noreferrer">agilex.pro ↗</a>
+          </div>
+        </article>
+
+        <article class="project-card accent-amber reveal" data-cats="web tools">
+          <div class="project-head">
+            <span class="project-icon" aria-hidden="true">VT</span>
+            <span class="project-cat">Web · Данные</span>
+          </div>
+          <h3>Вартон × АСТЗ</h3>
+          <p>Каталог светильников с подбором по 213 характеристикам: 23 570 артикулов, сверка данных сайта, паспортов и прайса, флаги расхождений, сравнение и подбор аналогов между двумя марками. Standalone HTML работает офлайн.</p>
+          <div class="project-tags"><span>Python</span><span>HTML/JS</span><span>Data pipeline</span></div>
+          <div class="project-links"><span class="private-note">локальный проект</span></div>
+        </article>
+
+        <article class="project-card accent-cyan reveal" data-cats="web backend tools">
+          <div class="project-head">
+            <span class="project-icon" aria-hidden="true">ЗК</span>
+            <span class="project-cat">Web · Data</span>
+          </div>
+          <h3>Закупки — дашборд тендеров</h3>
+          <p>Локальное веб-приложение для тендеров zakupki.gov.ru: загрузка 44-ФЗ и 223-ФЗ в PostgreSQL, файлы в S3, фоновые задания и мгновенный нечёткий поиск с опечатками и словоформами по всем полям.</p>
+          <div class="project-tags"><span>FastAPI</span><span>React</span><span>PostgreSQL 16</span><span>SeaweedFS</span><span>Docker</span></div>
+          <div class="project-links"><span class="private-note">self-hosted Git</span></div>
+        </article>
+
+        <article class="project-card accent-violet reveal" data-cats="web backend extensions">
+          <div class="project-head">
+            <span class="project-icon" aria-hidden="true">OT</span>
+            <span class="project-cat">Web · Full-stack</span>
+          </div>
+          <h3>OrderTracker</h3>
+          <p>Трекер заказов с Ozon, Wildberries и Яндекс Маркета: Chrome MV3-расширение собирает заказы, Go API на chi/pgx/JWT хранит данные, React SPA показывает единый список. Redis, миграции, Docker Compose.</p>
+          <div class="project-tags"><span>Go</span><span>React</span><span>TypeScript</span><span>Tailwind</span><span>Redis</span></div>
+          <div class="project-links"><span class="private-note">локальный проект</span></div>
+        </article>
+
+        <article class="project-card accent-green reveal" data-cats="web backend desktop">
+          <div class="project-head">
+            <span class="project-icon" aria-hidden="true">AS</span>
+            <span class="project-cat">Desktop · C++</span>
+          </div>
+          <h3>AI Sessions</h3>
+          <p>Нативный браузер истории сессий Claude Code и OpenCode: чистый Win32/C++20, один самодостаточный exe без зависимостей. Выделение строк как в Проводнике, сортировки, поиск, удаление устаревших сессий.</p>
+          <div class="project-tags"><span>C++20</span><span>Win32 API</span><span>SQLite</span></div>
+          <div class="project-links">
+            <a href="https://github.com/agarkoff/aisessions" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="project-card accent-violet reveal" data-cats="tools web backend">
+          <div class="project-head">
+            <span class="project-icon" aria-hidden="true">JT</span>
+            <span class="project-cat">Инструменты · Go</span>
+          </div>
+          <h3>JiraTools</h3>
+          <p>Веб-инструменты для анализа и сопровождения задач Jira: задачи-сироты, загрузка исполнителей, диаграмма Ганта, проверка связей задач/историй/эпиков, экспорт и интеграция с GitLab.</p>
+          <div class="project-tags"><span>Go</span><span>PostgreSQL</span><span>SSE</span><span>React</span><span>Vite</span></div>
+          <div class="project-links">
+            <a href="https://github.com/agarkoff/JiraTools" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="project-card accent-cyan reveal" data-cats="tools backend">
+          <div class="project-head">
+            <span class="project-icon" aria-hidden="true">DS</span>
+            <span class="project-cat">CLI · Go</span>
+          </div>
+          <h3>DeployScript</h3>
+          <p>Инструмент автоматического развёртывания множества микросервисов: YAML-конфигурация, последовательные и параллельные пайплайны по контурам, Maven-сборка и версии, Git-операции, мониторинг GitLab CI/CD и режим продолжения после сбоя.</p>
+          <div class="project-tags"><span>Go</span><span>GitLab CI/CD</span><span>Maven</span><span>YAML</span></div>
+          <div class="project-links">
+            <a href="https://github.com/agarkoff/DeployScript" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="project-card accent-orange reveal" data-cats="desktop tools">
+          <div class="project-head">
+            <span class="project-icon" aria-hidden="true">RP</span>
+            <span class="project-cat">Desktop · C#</span>
+          </div>
+          <h3>RevitPrinter</h3>
+          <p>Бесперебойная пакетная печать листов Autodesk Revit в PDF: плагин для Revit 2025 и WPF-runner, автоперезапуск после крашей, допечатка проблемных листов, превью в реальном времени и склейка в один документ.</p>
+          <div class="project-tags"><span>C# 12</span><span>.NET 8</span><span>WPF</span><span>Revit API</span><span>PDFsharp</span></div>
+          <div class="project-links">
+            <a href="https://github.com/agarkoff/RevitPrinter" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="project-card accent-green reveal" data-cats="backend web">
+          <div class="project-head">
+            <span class="project-icon" aria-hidden="true">BD</span>
+            <span class="project-cat">Java · Spring</span>
+          </div>
+          <h3>Bonds</h3>
+          <p>Система мониторинга и анализа рынка облигаций: данные MOEX ISS и T-Bank Invest API, рейтинги RaExpert и Dohod, расчёт доходности к погашению и оферте с НДФЛ и комиссиями, веб-интерфейс и Telegram-бот с подписками.</p>
+          <div class="project-tags"><span>Java 11</span><span>Spring Boot 2.7</span><span>PostgreSQL</span><span>Liquibase</span><span>Telegram</span></div>
+          <div class="project-links">
+            <a href="https://github.com/agarkoff/Bonds" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="project-card accent-violet reveal" data-cats="backend tools web">
+          <div class="project-head">
+            <span class="project-icon" aria-hidden="true">SR</span>
+            <span class="project-cat">Rust · Поиск</span>
+          </div>
+          <h3>AI Search</h3>
+          <p>Локальная гибридная поисковая система по архиву файлов: каталог метаданных, полнотекстовый Tantivy и векторный Qdrant, OCR, Vision, эмбеддинги BGE-M3, RAG-чат с цитированием и Docker-развёртывание.</p>
+          <div class="project-tags"><span>Rust</span><span>Tantivy</span><span>Qdrant</span><span>SQLite</span><span>Docker</span></div>
+          <div class="project-links"><span class="private-note">локальный проект</span></div>
+        </article>
+
+        <article class="project-card accent-amber reveal" data-cats="extensions tools">
+          <div class="project-head">
+            <span class="project-icon" aria-hidden="true">TV</span>
+            <span class="project-cat">Расширение · MV3</span>
+          </div>
+          <h3>TOTP Vault</h3>
+          <p>Локальный браузерный аутентификатор TOTP/HOTP для Chrome, Edge и Firefox: полностью офлайн, шифрованное хранилище PBKDF2-SHA256 на 600 000 итераций и AES-256-GCM, импорт из Google Authenticator, QR и камеры.</p>
+          <div class="project-tags"><span>JavaScript</span><span>WebCrypto</span><span>Manifest V3</span><span>Firefox</span></div>
+          <div class="project-links"><span class="private-note">локальный проект</span></div>
+        </article>
+
+        <article class="project-card accent-cyan reveal" data-cats="extensions tools">
+          <div class="project-head">
+            <span class="project-icon" aria-hidden="true">VE</span>
+            <span class="project-cat">Расширение · Vault</span>
+          </div>
+          <h3>Vault Folder Explorer</h3>
+          <p>IDE-подобный проводник для HashiCorp Vault KV v1/v2: несколько кластеров со своими корнями, ленивое дерево папок, переход по пути, рекурсивный поиск, diff папок, история версий и безопасные операции с секретами.</p>
+          <div class="project-tags"><span>JavaScript</span><span>Manifest V3</span><span>Vault KV</span></div>
+          <div class="project-links"><span class="private-note">локальный проект</span></div>
+        </article>
+
+        <article class="project-card accent-orange reveal" data-cats="extensions tools">
+          <div class="project-head">
+            <span class="project-icon" aria-hidden="true">LV</span>
+            <span class="project-cat">Расширение · Логи</span>
+          </div>
+          <h3>Loki Viewer</h3>
+          <p>Быстрый и плотный интерфейс для логов Grafana Loki поверх текущей сессии: виртуализированный список, гистограмма, подстрочный и серверный поиск в LogQL, фасеты, фильтры по JSON-атрибутам и настраиваемые колонки.</p>
+          <div class="project-tags"><span>JavaScript</span><span>Manifest V3</span><span>LogQL</span><span>Grafana</span></div>
+          <div class="project-links"><span class="private-note">локальный проект</span></div>
+        </article>
+
+        <article class="project-card accent-green reveal" data-cats="desktop tools">
+          <div class="project-head">
+            <span class="project-icon" aria-hidden="true">YD</span>
+            <span class="project-cat">CLI · Rust</span>
+          </div>
+          <h3>yd2 — Яндекс.Диск</h3>
+          <p>Агент синхронизации с Яндекс.Диском на официальном REST API: любое число пар «локальный каталог ↔ каталог на Диске», разовый запуск и демон, нативное окно на Win32-контролах, трей, автозапуск и статистика.</p>
+          <div class="project-tags"><span>Rust</span><span>Win32</span><span>REST API</span></div>
+          <div class="project-links"><span class="private-note">локальный проект</span></div>
+        </article>
+
+        <article class="project-card accent-violet reveal" data-cats="desktop tools">
+          <div class="project-head">
+            <span class="project-icon" aria-hidden="true">P2</span>
+            <span class="project-cat">Retro · Reverse</span>
+          </div>
+          <h3>Prehistorik 2 — HD remaster</h3>
+          <p>Фанатский ресёрч по пересборке графики Prehistorik 2 (Titus, 1993): вскрыты форматы SQZ (LZW-вариант) и EAT (LZ77), распакованы и отрендерены все ресурсы, подготовлен запуск оригинала через DOSBox Staging.</p>
+          <div class="project-tags"><span>Python</span><span>Reverse engineering</span><span>DOSBox</span></div>
+          <div class="project-links"><span class="private-note">локальный проект</span></div>
+        </article>
+      </div>
+
+      <div class="other-repos reveal">
+        <h3>Ещё на GitHub</h3>
+        <div class="repo-chips">
+          <a href="https://github.com/agarkoff/Drive" target="_blank" rel="noopener noreferrer"><strong>Drive</strong><span>Go-симуляция движения на автостраде с WebSocket</span></a>
+          <a href="https://github.com/agarkoff/Akelpad" target="_blank" rel="noopener noreferrer"><strong>Akelpad</strong><span>Сборка и доработка редактора AkelPad 2.10 на C++</span></a>
+          <a href="https://github.com/agarkoff/PaymentRobot" target="_blank" rel="noopener noreferrer"><strong>PaymentRobot</strong><span>Автоматизация отметок оплат на сайтах совместных покупок</span></a>
+          <a href="https://github.com/agarkoff/MailHandler" target="_blank" rel="noopener noreferrer"><strong>MailHandler</strong><span>Обработка почты, фильтры и шаблонные автоответы</span></a>
+          <a href="https://github.com/agarkoff/read-view" target="_blank" rel="noopener noreferrer"><strong>read-view</strong><span>Проверка и управление представлениями данных</span></a>
+          <a href="https://github.com/agarkoff/go-network-connections" target="_blank" rel="noopener noreferrer"><strong>go-network-connections</strong><span>Сетевые соединения на Go</span></a>
+          <a href="https://github.com/agarkoff/FlinkFilter" target="_blank" rel="noopener noreferrer"><strong>FlinkFilter</strong><span>Браузерное расширение для фильтрации</span></a>
+          <a href="https://github.com/agarkoff/ExceptionAnalyzer" target="_blank" rel="noopener noreferrer"><strong>ExceptionAnalyzer</strong><span>Разбор и анализ исключений</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills" aria-labelledby="skills-title">
+      <div class="section-head reveal">
+        <p class="section-eyebrow">04 — Стек</p>
+        <h2 id="skills-title">Технологии в работе</h2>
+        <p class="section-lead">Основной стек — Java/Spring и реляционные базы; для инструментов и собственных продуктов — Go, Rust, C++, C# и веб-фронтенд.</p>
+      </div>
+
+      <div class="marquee reveal" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Java 17</span><span>Spring Boot 3</span><span>Hibernate</span><span>PostgreSQL</span><span>Kafka</span><span>RabbitMQ</span><span>Rust</span><span>Go</span><span>C++20</span><span>C# / .NET 8</span><span>React</span><span>TypeScript</span><span>Docker</span><span>Kubernetes</span><span>GitLab CI/CD</span><span>Grafana</span><span>Python</span><span>PowerShell</span>
+          <span>Java 17</span><span>Spring Boot 3</span><span>Hibernate</span><span>PostgreSQL</span><span>Kafka</span><span>RabbitMQ</span><span>Rust</span><span>Go</span><span>C++20</span><span>C# / .NET 8</span><span>React</span><span>TypeScript</span><span>Docker</span><span>Kubernetes</span><span>GitLab CI/CD</span><span>Grafana</span><span>Python</span><span>PowerShell</span>
+        </div>
+      </div>
+
+      <div class="skills-grid">
+        <article class="skill-card reveal">
+          <h3>Backend</h3>
+          <div class="skill-tags">
+            <span>Java 17</span><span>Spring Boot 3</span><span>Spring Framework</span><span>Hibernate ORM</span><span>JPA</span><span>JDBC</span><span>REST</span><span>SOAP</span><span>OAuth2</span><span>PostgreSQL</span><span>Oracle</span><span>MySQL</span>
+          </div>
+        </article>
+        <article class="skill-card reveal">
+          <h3>Сообщения и данные</h3>
+          <div class="skill-tags">
+            <span>Kafka</span><span>RabbitMQ</span><span>ActiveMQ</span><span>Elasticsearch</span><span>Liquibase</span><span>SQL</span><span>Thymeleaf</span><span>jsoup</span><span>Apache POI</span>
+          </div>
+        </article>
+        <article class="skill-card reveal">
+          <h3>Языки</h3>
+          <div class="skill-tags">
+            <span>Java</span><span>Go</span><span>Rust</span><span>C++20</span><span>C# 12</span><span>TypeScript</span><span>JavaScript</span><span>Python</span><span>PowerShell</span><span>SQL</span>
+          </div>
+        </article>
+        <article class="skill-card reveal">
+          <h3>Инфраструктура</h3>
+          <div class="skill-tags">
+            <span>Docker</span><span>Docker Compose</span><span>GitLab CI/CD</span><span>Jenkins</span><span>Maven</span><span>Gradle</span><span>Kubernetes</span><span>Grafana</span><span>Loki</span><span>Logstash</span><span>ELK</span><span>Git</span>
+          </div>
+        </article>
+        <article class="skill-card reveal">
+          <h3>Frontend и расширения</h3>
+          <div class="skill-tags">
+            <span>React</span><span>Vite</span><span>Tailwind</span><span>TanStack Query</span><span>WebSocket</span><span>SSE</span><span>Chrome MV3</span><span>WebExtensions</span><span>WebCrypto</span>
+          </div>
+        </article>
+        <article class="skill-card reveal">
+          <h3>Парсинг и автоматизация</h3>
+          <div class="skill-tags">
+            <span>Selenium</span><span>PhantomJS</span><span>Apache HttpClient</span><span>OkHttp</span><span>TOR</span><span>Swing</span><span>WPF</span><span>Win32 API</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="parsers" aria-labelledby="parsers-title">
+      <div class="parsers-banner reveal">
+        <div class="parsers-copy">
+          <p class="section-eyebrow">05 — Наследие mister-parser</p>
+          <h2 id="parsers-title"><span class="grad-text">1 606 парсеров</span> интернет-магазинов и прайсов</h2>
+          <p>
+            С 2013 года парсеры — отдельное направление работы: Java + Swing, Apache HttpClient, OkHttp, Selenium, jsoup,
+            Apache POI и обработка Excel-прайсов. Программы собирали товары, цены, фотографии и характеристики для сотен
+            организаций совместных покупок по всей России. Часть инструментов — <strong>PaymentRobot</strong>,
+            <strong>MailHandler</strong>, загрузчики изображений — также лежит на GitHub.
+          </p>
+          <div class="parsers-actions">
+            <a class="btn btn-primary" href="parsers.html">Открыть каталог парсеров</a>
+            <a class="btn btn-ghost" href="https://github.com/agarkoff" target="_blank" rel="noopener noreferrer">Профиль GitHub ↗</a>
+          </div>
+        </div>
+        <div class="parsers-visual" aria-hidden="true">
+          <div class="parser-counter"><span data-count="1606">0</span></div>
+          <div class="parser-counter-label">парсеров в каталоге</div>
+          <div class="parser-cloud">
+            <span>03market</span><span>1000platkov</span><span>1000pokupokShop</span><span>1001dress</span><span>1001meloch</span><span>100tut</span><span>10kor</span><span>1okey</span><span>316</span><span>3davto</span><span>4fresh</span><span>7odejek</span><span>888ok</span><span>A1cosm</span><span>Acoola</span><span>Addic</span><span>Alfa812</span><span>AllianceBags</span><span>AlmondShop</span><span>AltaTex</span><span>ZimaZima</span><span>Zironka</span><span>Zonts</span><span>ZukkaKids</span><span>ZvezdaOrgRu</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="#top">
+          <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+          <span class="brand-text">mister<span class="brand-underscore">_</span>parser</span>
+        </a>
+        <p>Портфолио и каталог проектов. Собрано из открытых репозиториев GitHub, self-hosted Git и локальных проектов. Без персональных контактов и приватных данных.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Разделы</h3>
+        <a href="#about">Обо мне</a>
+        <a href="#experience">Опыт</a>
+        <a href="#projects">Проекты</a>
+        <a href="#skills">Стек</a>
+        <a href="parsers.html">Каталог парсеров</a>
+      </div>
+      <div class="footer-col">
+        <h3>Ссылки</h3>
+        <a href="https://github.com/agarkoff" target="_blank" rel="noopener noreferrer">GitHub · agarkoff ↗</a>
+        <a href="https://git.mister-parser.ru/" target="_blank" rel="noopener noreferrer">Self-hosted Git ↗</a>
+        <span class="footer-note">Сайт без трекеров и внешней аналитики</span>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 mister-parser.ru</span>
+      <span>Сделано с вниманием к деталям</span>
+    </div>
+  </footer>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Станислав Агарков",
+    "jobTitle": "Java Senior/Lead Developer",
+    "url": "https://mister-parser.ru/",
+    "sameAs": ["https://github.com/agarkoff"]
+  }
+  </script>
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>
