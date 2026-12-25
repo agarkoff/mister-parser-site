@@ -30,5 +30,19 @@ docker run --rm -p 8080:80 mister-parser-site
 
 ## Деплой
 
-Docker-образ собирается на Dockhost из репозитория `https://git.mister-parser.ru/root/mister-parser-site.git`
-(ветка `master`) и раздаётся контейнером `mister-parser-site` по домену `http://mister-parser.ru/`.
+Основной вариант — **GitHub Pages** из публичного репозитория `https://github.com/agarkoff/mister-parser-site`
+(ветка `master`, файл `CNAME` с доменом `mister-parser.ru`).
+
+DNS для apex-домена `mister-parser.ru` (A-записи):
+
+```
+185.199.108.153
+185.199.109.153
+185.199.110.153
+185.199.111.153
+```
+
+Для `www` — CNAME `www` → `agarkoff.github.io`.
+
+Запасной вариант — контейнер `mister-parser-site` на Dockhost, собранный из
+`https://git.mister-parser.ru/root/mister-parser-site.git` (использовался до переезда на GitHub Pages).
